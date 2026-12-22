@@ -1,20 +1,20 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "generatedAt": "2026-12-22T16:50:12.773Z",
+  "generatedAt": "2026-12-22T22:00:24.551Z",
   "targetCount": 30,
   "complete": true,
   "reason": "target_reached",
   "rateLimited": false,
-  "requests": 183,
+  "requests": 167,
   "scannedSeedCount": 29,
   "pooledUsers": 450,
   "summary": {
-    "scanned": 88,
+    "scanned": 75,
     "already_liked": 1,
-    "existing_relationship_or_unknown": 10,
-    "insufficient_follow_gap": 41,
-    "inactive_30_days": 6,
+    "existing_relationship_or_unknown": 6,
+    "insufficient_follow_gap": 35,
+    "inactive_30_days": 3,
     "unknown_like_state": 0,
     "unknown_articles": 0,
     "invalid_profile": 0,
@@ -26,8 +26,8 @@
       "name": "丸山角蔵",
       "profileUrl": "https://note.com/maruyamakakuzou",
       "following": 842,
-      "followers": 578,
-      "gap": 264,
+      "followers": 579,
+      "gap": 263,
       "articleTitle": "【角蔵の考察】あのころ「出会い系」と呼ばれた場所で　会員10万人のサイトをやっていた私の話",
       "publishedAt": "2026-12-17T11:12:56.000Z",
       "articleUrl": "https://note.com/maruyamakakuzou/n/n90b755ebba35",
@@ -43,8 +43,8 @@
       "name": "ルネヴィアーレ｜星の案内猫ミリア",
       "profileUrl": "https://note.com/luneviare",
       "following": 531,
-      "followers": 309,
-      "gap": 222,
+      "followers": 311,
+      "gap": 220,
       "articleTitle": "あなたは、幸せを受け取っていい。｜女帝【月夜の一枚 #15】",
       "publishedAt": "2026-12-22T11:37:25.000Z",
       "articleUrl": "https://note.com/luneviare/n/n1c4c7b578f08",
@@ -56,29 +56,12 @@
       ]
     },
     {
-      "user": "alert_emu5521",
-      "name": "FASHION INDEX",
-      "profileUrl": "https://note.com/alert_emu5521",
-      "following": 435,
-      "followers": 282,
-      "gap": 153,
-      "articleTitle": "2026年秋冬ファッショントレンド総特集｜注目ブランドの新作・人気アイテム・最新スタイルを徹底解説",
-      "publishedAt": "2026-12-21T15:15:22.000Z",
-      "articleUrl": "https://note.com/alert_emu5521/n/n2ecee9848bba",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "rosanna_lips",
-        "hono9556"
-      ]
-    },
-    {
       "user": "genial_serval461",
       "name": "結月による幸せな生活の知識＠相互フォロー",
       "profileUrl": "https://note.com/genial_serval461",
-      "following": 167,
-      "followers": 23,
-      "gap": 144,
+      "following": 182,
+      "followers": 28,
+      "gap": 154,
       "articleTitle": "【空港で泣かない】スーツケースは何泊で何L？泊数別サイズ目安と機内持ち込みおすすめランキング5選【2027年版】",
       "publishedAt": "2026-12-22T14:56:07.000Z",
       "articleUrl": "https://note.com/genial_serval461/n/n8c0692e80312",
@@ -94,8 +77,8 @@
       "name": "わくわくwork太郎｜ビジネススキルで働く手助けを",
       "profileUrl": "https://note.com/wakuwakuworktaro",
       "following": 438,
-      "followers": 310,
-      "gap": 128,
+      "followers": 312,
+      "gap": 126,
       "articleTitle": "＃6｜業務改善の迷宮から今すぐ脱出しろ！迷えるビジネスパーソンを救う最強法則「ECRSの原則」",
       "publishedAt": "2026-12-17T08:50:03.000Z",
       "articleUrl": "https://note.com/wakuwakuworktaro/n/nee1d8a001486",
@@ -110,12 +93,12 @@
       "user": "ouchi_trend_bin",
       "name": "おうちトレンド便",
       "profileUrl": "https://note.com/ouchi_trend_bin",
-      "following": 285,
-      "followers": 185,
-      "gap": 100,
-      "articleTitle": "【冬至特集】1年で昼が最も短い日！夜が長い冬だから楽しめること、ゆず湯・かぼちゃの由来や冬の星空も紹介【うちトレNEXT】",
-      "publishedAt": "2026-12-22T14:00:51.000Z",
-      "articleUrl": "https://note.com/ouchi_trend_bin/n/nc06d83ed3fdf",
+      "following": 286,
+      "followers": 189,
+      "gap": 97,
+      "articleTitle": "昨夜あまり眠れなかった！睡眠不足の朝を乗り切る応急対処法10選！効果的な仮眠・眠気覚まし・食事の工夫と無理をしない過ごし方【うちトレNEXT】",
+      "publishedAt": "2026-12-22T21:51:08.000Z",
+      "articleUrl": "https://note.com/ouchi_trend_bin/n/n7c4c10f83c0c",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -128,8 +111,8 @@
       "name": "サ・ムラ・イ ――憲法・選挙・平和とAIイラストの衝突",
       "profileUrl": "https://note.com/sa_mura_i",
       "following": 4628,
-      "followers": 1629,
-      "gap": 2999,
+      "followers": 1628,
+      "gap": 3000,
       "articleTitle": "政治資金を稼ぐために(書道教室編)",
       "publishedAt": "2026-12-22T08:06:32.000Z",
       "articleUrl": "https://note.com/sa_mura_i/n/n8271e754e3f4",
@@ -144,8 +127,8 @@
       "name": "みなみ",
       "profileUrl": "https://note.com/mina_o18",
       "following": 2771,
-      "followers": 1439,
-      "gap": 1332,
+      "followers": 1441,
+      "gap": 1330,
       "articleTitle": "【動画づくりが苦手な人へ】もう縦動画の字幕で夜ふかししない。GoogleのColabの中のAIに「縦にして、字幕つけて」と一文で頼んだ記録｜そのまま使える依頼文つき",
       "publishedAt": "2026-12-04T14:13:41.000Z",
       "articleUrl": "https://note.com/mina_o18/n/nc100cc8270a7",
@@ -159,9 +142,9 @@
       "user": "witty_boar6586",
       "name": "HIT競艇予想｜三連単専門競艇予想｜フォロバ100",
       "profileUrl": "https://note.com/witty_boar6586",
-      "following": 1924,
+      "following": 1926,
       "followers": 1309,
-      "gap": 615,
+      "gap": 617,
       "articleTitle": "🎯 的中速報【12/22】常滑8R 回収率1092% 的中（本日 2 レース的中）",
       "publishedAt": "2026-12-22T07:17:36.000Z",
       "articleUrl": "https://note.com/witty_boar6586/n/n1c70cfe9937f",
@@ -188,44 +171,12 @@
       ]
     },
     {
-      "user": "maisye",
-      "name": "マイシェ｜時間なくてもできる副収入のつくりかた",
-      "profileUrl": "https://note.com/maisye",
-      "following": 1340,
-      "followers": 734,
-      "gap": 606,
-      "articleTitle": "おふろで息子が呪文をとなえた。また一歩、夢に近づいた",
-      "publishedAt": "2026-12-18T23:26:25.000Z",
-      "articleUrl": "https://note.com/maisye/n/n9564bae9f2be",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "akari_seaart"
-      ]
-    },
-    {
-      "user": "soft_mofu",
-      "name": "もふにょ|全自動副業",
-      "profileUrl": "https://note.com/soft_mofu",
-      "following": 880,
-      "followers": 461,
-      "gap": 419,
-      "articleTitle": "1/16は全員500円が2つ｜就活生が今から準備する特典カレンダー",
-      "publishedAt": "2026-12-22T11:05:39.000Z",
-      "articleUrl": "https://note.com/soft_mofu/n/n7b5d249b7668",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "sessha"
-      ]
-    },
-    {
       "user": "hearty_mint9651",
       "name": "カフェLounge雅",
       "profileUrl": "https://note.com/hearty_mint9651",
       "following": 805,
-      "followers": 473,
-      "gap": 332,
+      "followers": 474,
+      "gap": 331,
       "articleTitle": "🌸寒椿とお善哉🌸",
       "publishedAt": "2026-12-18T11:04:12.000Z",
       "articleUrl": "https://note.com/hearty_mint9651/n/na08b4762eda5",
@@ -240,8 +191,8 @@
       "name": "ポチ太郎＠真面目な人のための真摯な脱力マネジメント",
       "profileUrl": "https://note.com/gifted_dahlia874",
       "following": 794,
-      "followers": 497,
-      "gap": 297,
+      "followers": 500,
+      "gap": 294,
       "articleTitle": "第32話：「今の自分のまま役職をください」と言う部下に、どう向き合うか？―年末の1on1で悩む管理職へ、「要件」で目を覚まさせる現実解",
       "publishedAt": "2026-12-17T06:50:37.000Z",
       "articleUrl": "https://note.com/gifted_dahlia874/n/n6f44ed62db3e",
@@ -252,28 +203,12 @@
       ]
     },
     {
-      "user": "proper_quince481",
-      "name": "かかし@フォロバ100歯科医師歴15年以上",
-      "profileUrl": "https://note.com/proper_quince481",
-      "following": 723,
-      "followers": 486,
-      "gap": 237,
-      "articleTitle": "第4回：プラークと歯石 — 歯みがきで取れるもの、取れないもの",
-      "publishedAt": "2026-12-22T11:20:49.000Z",
-      "articleUrl": "https://note.com/proper_quince481/n/nfdd1990ac680",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "rosanna_lips"
-      ]
-    },
-    {
       "user": "tarara9",
       "name": "鬼軍曹の診察室",
       "profileUrl": "https://note.com/tarara9",
       "following": 614,
-      "followers": 382,
-      "gap": 232,
+      "followers": 385,
+      "gap": 229,
       "articleTitle": "「先生からも言ってやってください」妻にそう頼まれた腎臓内科医の本音",
       "publishedAt": "2026-12-22T06:01:34.000Z",
       "articleUrl": "https://note.com/tarara9/n/nef88003180f6",
@@ -287,12 +222,44 @@
       "user": "taketonen_dj",
       "name": "縁側のタケトネン＠答えを急がず、ただ聴く人",
       "profileUrl": "https://note.com/taketonen_dj",
-      "following": 487,
-      "followers": 274,
-      "gap": 213,
-      "articleTitle": "条件のいい職場なのに、組織に気持ちが入らない。それでも、罪悪感がない理由",
-      "publishedAt": "2026-12-18T21:51:12.000Z",
-      "articleUrl": "https://note.com/taketonen_dj/n/n2cdfe03666f8",
+      "following": 490,
+      "followers": 275,
+      "gap": 215,
+      "articleTitle": "ある事業所の就職説明会に行く朝、少しワクワクしている自分がいた",
+      "publishedAt": "2026-12-22T21:51:28.000Z",
+      "articleUrl": "https://note.com/taketonen_dj/n/n3c0485ff7f9c",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "hono9556"
+      ]
+    },
+    {
+      "user": "muppy678",
+      "name": "muppy｜2児パパの旅と農と挑戦",
+      "profileUrl": "https://note.com/muppy678",
+      "following": 363,
+      "followers": 200,
+      "gap": 163,
+      "articleTitle": "【第8回ハワイ旅行 Day1】まさかのランダムチェック&初のANAカウチシートでホノルルへ｜muppy｜2児パパの旅と農と挑戦",
+      "publishedAt": "2026-12-20T09:59:19.000Z",
+      "articleUrl": "https://note.com/muppy678/n/nc10de2b16e3b",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
+      ]
+    },
+    {
+      "user": "alert_emu5521",
+      "name": "FASHION INDEX",
+      "profileUrl": "https://note.com/alert_emu5521",
+      "following": 435,
+      "followers": 283,
+      "gap": 152,
+      "articleTitle": "2026年秋冬ファッショントレンド総特集｜注目ブランドの新作・人気アイテム・最新スタイルを徹底解説",
+      "publishedAt": "2026-12-21T15:15:22.000Z",
+      "articleUrl": "https://note.com/alert_emu5521/n/n2ecee9848bba",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -304,11 +271,27 @@
       "name": "清子｜72歳・元看護師",
       "profileUrl": "https://note.com/yoru_genba_memo",
       "following": 326,
-      "followers": 188,
-      "gap": 138,
+      "followers": 191,
+      "gap": 135,
       "articleTitle": "退院の日、何も言わずに帰った患者さんが、枕元に置いていったもの",
       "publishedAt": "2026-12-22T00:05:33.000Z",
       "articleUrl": "https://note.com/yoru_genba_memo/n/nf30e8659d20d",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
+      ]
+    },
+    {
+      "user": "myakoru666",
+      "name": "小悪魔みゃこる😈",
+      "profileUrl": "https://note.com/myakoru666",
+      "following": 313,
+      "followers": 178,
+      "gap": 135,
+      "articleTitle": "【ロマンスの神様】2年ぶりにできたオキニを一瞬で失った話〔後編〕",
+      "publishedAt": "2026-12-18T10:53:20.000Z",
+      "articleUrl": "https://note.com/myakoru666/n/nb3996976a3a7",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -351,9 +334,9 @@
       "user": "iroiroaru1423",
       "name": "ひとやすみ",
       "profileUrl": "https://note.com/iroiroaru1423",
-      "following": 375,
-      "followers": 314,
-      "gap": 61,
+      "following": 387,
+      "followers": 321,
+      "gap": 66,
       "articleTitle": "アメーバピグに入るために生きていた。うつ病で外に出られなかった私の話。",
       "publishedAt": "2026-12-22T16:29:33.000Z",
       "articleUrl": "https://note.com/iroiroaru1423/n/n65f8f32517ca",
@@ -361,6 +344,38 @@
       "status": "review_only",
       "prioritySources": [
         "rosanna_lips"
+      ]
+    },
+    {
+      "user": "yamadesu_1071",
+      "name": "やまです。きっかけを発信。",
+      "profileUrl": "https://note.com/yamadesu_1071",
+      "following": 122,
+      "followers": 58,
+      "gap": 64,
+      "articleTitle": "「また誘ってね」は、本心です",
+      "publishedAt": "2026-12-22T21:52:05.000Z",
+      "articleUrl": "https://note.com/yamadesu_1071/n/n6a225cee6f0d",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
+      ]
+    },
+    {
+      "user": "modern_hare4741",
+      "name": "悪戦苦闘マネージャーの奮闘記",
+      "profileUrl": "https://note.com/modern_hare4741",
+      "following": 393,
+      "followers": 337,
+      "gap": 56,
+      "articleTitle": "設備には予防保全、自分の歯には事後保全",
+      "publishedAt": "2026-12-22T11:50:19.000Z",
+      "articleUrl": "https://note.com/modern_hare4741/n/nda6c3900af68",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "potemushi"
       ]
     },
     {
@@ -384,8 +399,8 @@
       "name": "ヒロ｜人生100年時代のAI共創研究所",
       "profileUrl": "https://note.com/hiro_ai100_lab",
       "following": 85,
-      "followers": 47,
-      "gap": 38,
+      "followers": 48,
+      "gap": 37,
       "articleTitle": "67歳、指がつりそうになって買った6,980円このガジェット ― Stream Dock M18【2026年に買ってよかったもの】",
       "publishedAt": "2026-12-22T12:25:31.000Z",
       "articleUrl": "https://note.com/hiro_ai100_lab/n/n5512551938ae",
@@ -412,28 +427,12 @@
       ]
     },
     {
-      "user": "major_quoll3732",
-      "name": "管理者Ａ| 30代管理職　AIで作業効率化×収益化×マネジメント",
-      "profileUrl": "https://note.com/major_quoll3732",
-      "following": 57,
-      "followers": 25,
-      "gap": 32,
-      "articleTitle": "「いい感じに作って」では伝わらない ― AIに、デザインを言語化するよう頼めてる？",
-      "publishedAt": "2026-12-22T12:12:39.000Z",
-      "articleUrl": "https://note.com/major_quoll3732/n/nae008097c00b",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "akari_seaart"
-      ]
-    },
-    {
       "user": "nobu122_note",
       "name": "のんのん|60代でAIと友達になる",
       "profileUrl": "https://note.com/nobu122_note",
       "following": 206,
-      "followers": 176,
-      "gap": 30,
+      "followers": 178,
+      "gap": 28,
       "articleTitle": "60代・AI初心者でも、3週間でフォロワー163人。note1本の作り方公開",
       "publishedAt": "2026-12-22T12:33:06.000Z",
       "articleUrl": "https://note.com/nobu122_note/n/nb0ea94b13eb1",
@@ -441,6 +440,22 @@
       "status": "review_only",
       "prioritySources": [
         "potemushi"
+      ]
+    },
+    {
+      "user": "pochipo",
+      "name": "ぽち",
+      "profileUrl": "https://note.com/pochipo",
+      "following": 28,
+      "followers": 2,
+      "gap": 26,
+      "articleTitle": "クリスマス当日に台所で慌てる人へ｜献立を3つの時間帯に分けて、買い物と段取りを1枚で決める書き方",
+      "publishedAt": "2026-12-22T18:32:21.000Z",
+      "articleUrl": "https://note.com/pochipo/n/n054d07183aa4",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
       ]
     },
     {
@@ -460,38 +475,6 @@
       ]
     },
     {
-      "user": "makki_compass",
-      "name": "マッキー｜もう副業で遠回りしない",
-      "profileUrl": "https://note.com/makki_compass",
-      "following": 46,
-      "followers": 26,
-      "gap": 20,
-      "articleTitle": "副業の教材やツールに約200万円。たどり着いた答えは、会社の創業社長が教えてくれていた。",
-      "publishedAt": "2026-12-22T11:12:56.000Z",
-      "articleUrl": "https://note.com/makki_compass/n/n558a9f372ae2",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "rosanna_lips"
-      ]
-    },
-    {
-      "user": "large_myrtle9994",
-      "name": "大塚　憲彦",
-      "profileUrl": "https://note.com/large_myrtle9994",
-      "following": 32,
-      "followers": 18,
-      "gap": 14,
-      "articleTitle": "第6話【高齢者の転倒・圧迫骨折】それでも老いる 〜「大げさにしないで」と笑う87歳に、救急搬送で告げられた診断",
-      "publishedAt": "2026-12-22T12:13:46.000Z",
-      "articleUrl": "https://note.com/large_myrtle9994/n/n63176e8cd5db",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "rosanna_lips"
-      ]
-    },
-    {
       "user": "hiyori_kiroku",
       "name": "綴木ひより",
       "profileUrl": "https://note.com/hiyori_kiroku",
@@ -505,6 +488,22 @@
       "status": "review_only",
       "prioritySources": [
         "potemushi"
+      ]
+    },
+    {
+      "user": "large_myrtle9994",
+      "name": "大塚　憲彦",
+      "profileUrl": "https://note.com/large_myrtle9994",
+      "following": 32,
+      "followers": 19,
+      "gap": 13,
+      "articleTitle": "第6話【高齢者の転倒・圧迫骨折】それでも老いる 〜「大げさにしないで」と笑う87歳に、救急搬送で告げられた診断",
+      "publishedAt": "2026-12-22T12:13:46.000Z",
+      "articleUrl": "https://note.com/large_myrtle9994/n/n63176e8cd5db",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
       ]
     }
   ]
