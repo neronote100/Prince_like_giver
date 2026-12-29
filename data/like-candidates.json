@@ -1,20 +1,20 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "generatedAt": "2026-12-29T02:26:28.839Z",
+  "generatedAt": "2026-12-29T11:01:28.200Z",
   "targetCount": 30,
   "complete": true,
   "reason": "target_reached",
   "rateLimited": false,
-  "requests": 146,
+  "requests": 136,
   "scannedSeedCount": 29,
   "pooledUsers": 450,
   "summary": {
-    "scanned": 57,
+    "scanned": 48,
     "already_liked": 0,
     "existing_relationship_or_unknown": 2,
-    "insufficient_follow_gap": 23,
-    "inactive_30_days": 2,
+    "insufficient_follow_gap": 15,
+    "inactive_30_days": 1,
     "unknown_like_state": 0,
     "unknown_articles": 0,
     "invalid_profile": 0,
@@ -22,28 +22,11 @@
   },
   "candidates": [
     {
-      "user": "aihisyomama",
-      "name": "AI秘書ママ",
-      "profileUrl": "https://note.com/aihisyomama",
-      "following": 158,
-      "followers": 59,
-      "gap": 99,
-      "articleTitle": "朝「おはよう」と言うだけで、今日のタスクを教えてもらう方法。3ステップで始められます",
-      "publishedAt": "2026-12-27T23:38:52.000Z",
-      "articleUrl": "https://note.com/aihisyomama/n/n007fae9ddcc4",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "rosanna_lips",
-        "potemushi"
-      ]
-    },
-    {
       "user": "gensan_2ndlife",
       "name": "ユウ",
       "profileUrl": "https://note.com/gensan_2ndlife",
-      "following": 318,
-      "followers": 250,
+      "following": 323,
+      "followers": 255,
       "gap": 68,
       "articleTitle": "LLM-jp-4.2とは？無料で自分のPCで動く国産AI、「考えてから答える」実力を3つだけ整理",
       "publishedAt": "2026-12-28T13:17:55.000Z",
@@ -56,12 +39,61 @@
       ]
     },
     {
+      "user": "witty_weasel7321",
+      "name": "サポ子",
+      "profileUrl": "https://note.com/witty_weasel7321",
+      "following": 47,
+      "followers": 29,
+      "gap": 18,
+      "articleTitle": "おやつと、心の処方箋。今日はカルディで買ったマンゴーのチョコレート🥭",
+      "publishedAt": "2026-12-25T09:51:00.000Z",
+      "articleUrl": "https://note.com/witty_weasel7321/n/nd20c5655aa49",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "hono9556",
+        "akari_seaart"
+      ]
+    },
+    {
+      "user": "kachisuji_6202",
+      "name": "【公式】勝ち馬解析ノート",
+      "profileUrl": "https://note.com/kachisuji_6202",
+      "following": 2562,
+      "followers": 525,
+      "gap": 2037,
+      "articleTitle": "12月29日(火) 大井10R［16:25発走］＆水沢12R［17:10発走］",
+      "publishedAt": "2026-12-29T04:04:07.000Z",
+      "articleUrl": "https://note.com/kachisuji_6202/n/ne8ba74346312",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "potemushi"
+      ]
+    },
+    {
+      "user": "woodtaro60",
+      "name": "錦光山和雄",
+      "profileUrl": "https://note.com/woodtaro60",
+      "following": 6399,
+      "followers": 5025,
+      "gap": 1374,
+      "articleTitle": "『攻撃学』を読んで、AI時代のサイバー攻撃から身を守る！",
+      "publishedAt": "2026-12-28T05:15:56.000Z",
+      "articleUrl": "https://note.com/woodtaro60/n/nfffb8f4dd215",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
+      ]
+    },
+    {
       "user": "ken_hakodate",
       "name": "KEN@DX/AI布教したい",
       "profileUrl": "https://note.com/ken_hakodate",
       "following": 3380,
-      "followers": 2413,
-      "gap": 967,
+      "followers": 2416,
+      "gap": 964,
       "articleTitle": "NotionとClaudeで案件の振り返り24本を社内ナレッジ集に集約した38歳PMの半年の記録",
       "publishedAt": "2026-12-28T12:31:33.000Z",
       "articleUrl": "https://note.com/ken_hakodate/n/n84b9a17f74f6",
@@ -72,12 +104,28 @@
       ]
     },
     {
+      "user": "azrlytnnote",
+      "name": "AZURELYTONE　(アズレリイトオン)",
+      "profileUrl": "https://note.com/azrlytnnote",
+      "following": 2908,
+      "followers": 2023,
+      "gap": 885,
+      "articleTitle": "【更新】肉を引きちぎる痛みすら武器にする。『AZURELYTONE』第2部 004話「体内」",
+      "publishedAt": "2026-12-28T19:06:26.000Z",
+      "articleUrl": "https://note.com/azrlytnnote/n/nbc79a82e1bb1",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
+      ]
+    },
+    {
       "user": "ripe_quail6550",
       "name": "kawaii days / 女の子のための情報メディア",
       "profileUrl": "https://note.com/ripe_quail6550",
       "following": 2152,
-      "followers": 1264,
-      "gap": 888,
+      "followers": 1279,
+      "gap": 873,
       "articleTitle": "恋愛をもっと楽しむための女子力アップ完全ガイド♡",
       "publishedAt": "2026-12-16T13:46:59.000Z",
       "articleUrl": "https://note.com/ripe_quail6550/n/nf5226691fdc1",
@@ -88,15 +136,15 @@
       ]
     },
     {
-      "user": "dandy_dunlin6590",
-      "name": "ガチャネコ@エッセイ＆メルカリ出品中@浮雲連（うきぐもれん）",
-      "profileUrl": "https://note.com/dandy_dunlin6590",
-      "following": 1299,
-      "followers": 662,
-      "gap": 637,
-      "articleTitle": "ポモドーロタイマーで効率化【2026年ベストバイ紹介】",
-      "publishedAt": "2026-12-28T10:00:00.000Z",
-      "articleUrl": "https://note.com/dandy_dunlin6590/n/n9a08127be14d",
+      "user": "lifecompassai",
+      "name": "夢健太郎🔯世情認知AI占術士🔶",
+      "profileUrl": "https://note.com/lifecompassai",
+      "following": 2082,
+      "followers": 1499,
+      "gap": 583,
+      "articleTitle": "「また詐欺かもしれん…」と怯える日々へ。AIを隣に置いて、穏やかな毎日を取り戻すシニアの防犯術【実践・AIとの共生】",
+      "publishedAt": "2026-12-24T08:37:57.000Z",
+      "articleUrl": "https://note.com/lifecompassai/n/n98a7bf475382",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -104,47 +152,15 @@
       ]
     },
     {
-      "user": "rabbitatsu",
-      "name": "ラビアツ",
-      "profileUrl": "https://note.com/rabbitatsu",
-      "following": 1047,
-      "followers": 458,
-      "gap": 589,
-      "articleTitle": "『明日行くところは、明日の夜に。』がTALESで初めてランクインしました！記念にショート動画を作ってみました",
-      "publishedAt": "2026-12-29T01:03:13.000Z",
-      "articleUrl": "https://note.com/rabbitatsu/n/n1e41d6ac4750",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "rosanna_lips"
-      ]
-    },
-    {
-      "user": "takeshi_nobuhara",
-      "name": "信原威（のぶはらたけし）｜世界を旅するCEO",
-      "profileUrl": "https://note.com/takeshi_nobuhara",
-      "following": 2281,
-      "followers": 1847,
-      "gap": 434,
-      "articleTitle": "神様を「玉ねぎ」と呼んだ小説が、ずっと心に残っていた｜海外の経営者と伊勢神宮へ行く理由",
-      "publishedAt": "2026-12-27T14:14:26.000Z",
-      "articleUrl": "https://note.com/takeshi_nobuhara/n/n9a70a5e013fe",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "hono9556"
-      ]
-    },
-    {
-      "user": "clear_aster1165",
-      "name": "SAISPE",
-      "profileUrl": "https://note.com/clear_aster1165",
-      "following": 651,
-      "followers": 231,
-      "gap": 420,
-      "articleTitle": "「三日坊主」を卒業!新年の目標が続く立て方【書きこめる目標シートつき】",
-      "publishedAt": "2026-12-25T01:01:44.000Z",
-      "articleUrl": "https://note.com/clear_aster1165/n/nf5b95159f073",
+      "user": "just_carp2118",
+      "name": "なまけん🦥",
+      "profileUrl": "https://note.com/just_carp2118",
+      "following": 1401,
+      "followers": 982,
+      "gap": 419,
+      "articleTitle": "【推し】noteの新しい楽しみ方を教えてくれた人｜推し｜日常びより",
+      "publishedAt": "2026-12-27T12:34:47.000Z",
+      "articleUrl": "https://note.com/just_carp2118/n/n9dafad53d9c4",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -152,15 +168,15 @@
       ]
     },
     {
-      "user": "ponsekun",
-      "name": "ポンセくん",
-      "profileUrl": "https://note.com/ponsekun",
-      "following": 530,
-      "followers": 230,
-      "gap": 300,
-      "articleTitle": "【麻雀編3】麻雀最強戦、北海道最強位決定戦の決勝に残った",
-      "publishedAt": "2026-12-28T21:42:14.000Z",
-      "articleUrl": "https://note.com/ponsekun/n/n22b7942e2b77",
+      "user": "awamihiko",
+      "name": "ひまつぶし漫画",
+      "profileUrl": "https://note.com/awamihiko",
+      "following": 720,
+      "followers": 408,
+      "gap": 312,
+      "articleTitle": "第53話　悩みが、笑いに変わる？！",
+      "publishedAt": "2026-12-26T23:46:27.000Z",
+      "articleUrl": "https://note.com/awamihiko/n/n61379fcd09f4",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -168,12 +184,28 @@
       ]
     },
     {
+      "user": "ice_coffee4866",
+      "name": "Ice Coffee",
+      "profileUrl": "https://note.com/ice_coffee4866",
+      "following": 564,
+      "followers": 257,
+      "gap": 307,
+      "articleTitle": "同窓会幹事のやりがいと難しさ",
+      "publishedAt": "2026-12-29T08:06:00.000Z",
+      "articleUrl": "https://note.com/ice_coffee4866/n/n05a714fba945",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "hono9556"
+      ]
+    },
+    {
       "user": "michi_konkatsu",
       "name": "michi｜30代の婚活マンガ",
       "profileUrl": "https://note.com/michi_konkatsu",
-      "following": 462,
-      "followers": 214,
-      "gap": 248,
+      "following": 466,
+      "followers": 217,
+      "gap": 249,
       "articleTitle": "初デートの公園、大きなリュックから出てきたもの",
       "publishedAt": "2026-12-21T12:04:45.000Z",
       "articleUrl": "https://note.com/michi_konkatsu/n/ne9495f90465d",
@@ -184,31 +216,47 @@
       ]
     },
     {
-      "user": "fair_owl425",
-      "name": "さとる",
-      "profileUrl": "https://note.com/fair_owl425",
-      "following": 779,
-      "followers": 535,
-      "gap": 244,
-      "articleTitle": "看護師18年目|教育係として2年目の成長速度とレールのズレに悩んだ話",
-      "publishedAt": "2026-12-26T11:20:20.000Z",
-      "articleUrl": "https://note.com/fair_owl425/n/na47bb827ce1c",
+      "user": "akifumi_endou",
+      "name": "馬場を読んで競馬に勝つ！",
+      "profileUrl": "https://note.com/akifumi_endou",
+      "following": 526,
+      "followers": 280,
+      "gap": 246,
+      "articleTitle": "2026年12月29日（火）競馬ブログまとめ",
+      "publishedAt": "2026-12-28T18:17:06.000Z",
+      "articleUrl": "https://note.com/akifumi_endou/n/n60b50f64f3df",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
-        "potemushi"
+        "rosanna_lips"
+      ]
+    },
+    {
+      "user": "ideal_mole5437",
+      "name": "ひよこ豆ママ。夫を10年以内にリタイアさせたい",
+      "profileUrl": "https://note.com/ideal_mole5437",
+      "following": 702,
+      "followers": 462,
+      "gap": 240,
+      "articleTitle": "【お年玉公開】17人に総額55,000円！共働き3人家族のリアルなお年玉事情。",
+      "publishedAt": "2026-12-26T14:45:18.000Z",
+      "articleUrl": "https://note.com/ideal_mole5437/n/n306172acfbfc",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
       ]
     },
     {
       "user": "iwaland38",
       "name": "いわランド｜AIと書く63歳",
       "profileUrl": "https://note.com/iwaland38",
-      "following": 617,
-      "followers": 382,
-      "gap": 235,
-      "articleTitle": "2027で、どんだけ遊べるか？｜日常びより",
-      "publishedAt": "2026-12-28T02:44:14.000Z",
-      "articleUrl": "https://note.com/iwaland38/n/nbda29189be39",
+      "following": 626,
+      "followers": 388,
+      "gap": 238,
+      "articleTitle": "公開から32分。私はnoteの記事を取り下げた",
+      "publishedAt": "2026-12-29T04:26:17.000Z",
+      "articleUrl": "https://note.com/iwaland38/n/n50d077532450",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -216,12 +264,28 @@
       ]
     },
     {
+      "user": "lovely_zinnia330",
+      "name": "フッキー",
+      "profileUrl": "https://note.com/lovely_zinnia330",
+      "following": 557,
+      "followers": 322,
+      "gap": 235,
+      "articleTitle": "大阪・天満の新年会のあと、気になる人へ何と送る？ お礼と次の誘いの日英文例",
+      "publishedAt": "2026-12-29T08:10:37.000Z",
+      "articleUrl": "https://note.com/lovely_zinnia330/n/ndbdff46a4e09",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
+      ]
+    },
+    {
       "user": "rosy_kiwi508",
       "name": "くるりく｜遠回り副業ログ",
       "profileUrl": "https://note.com/rosy_kiwi508",
-      "following": 1004,
+      "following": 1007,
       "followers": 777,
-      "gap": 227,
+      "gap": 230,
       "articleTitle": "【副業日記】50代未経験から年間48記事の継続案件へ。案件獲得までの実践ガイドを作りました！",
       "publishedAt": "2026-12-28T15:08:35.000Z",
       "articleUrl": "https://note.com/rosy_kiwi508/n/nc575046f4c0d",
@@ -235,8 +299,8 @@
       "user": "natsushio_haru",
       "name": "夏汐　晴",
       "profileUrl": "https://note.com/natsushio_haru",
-      "following": 396,
-      "followers": 175,
+      "following": 398,
+      "followers": 177,
       "gap": 221,
       "articleTitle": "川越の憧憬　第七話　時の鐘",
       "publishedAt": "2026-12-26T04:31:08.000Z",
@@ -248,12 +312,28 @@
       ]
     },
     {
+      "user": "genial_zephyr426",
+      "name": "AIエンジニア（仮）🐶",
+      "profileUrl": "https://note.com/genial_zephyr426",
+      "following": 502,
+      "followers": 302,
+      "gap": 200,
+      "articleTitle": "COCKPIT TACT 開発記｜一区切りついたはずなのに……",
+      "publishedAt": "2026-12-27T13:03:01.000Z",
+      "articleUrl": "https://note.com/genial_zephyr426/n/n290b2c4fecb6",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
+      ]
+    },
+    {
       "user": "uru32",
       "name": "uru32",
       "profileUrl": "https://note.com/uru32",
-      "following": 628,
+      "following": 630,
       "followers": 449,
-      "gap": 179,
+      "gap": 181,
       "articleTitle": "仕事を真面目にやるのは損？やる気ない人にモヤモヤする僕が決めた3つの線引き",
       "publishedAt": "2026-12-23T15:51:09.000Z",
       "articleUrl": "https://note.com/uru32/n/nd5c70b748727",
@@ -264,31 +344,15 @@
       ]
     },
     {
-      "user": "kesagiri_chop",
-      "name": "今朝霧チョップ",
-      "profileUrl": "https://note.com/kesagiri_chop",
-      "following": 344,
-      "followers": 192,
-      "gap": 152,
-      "articleTitle": "Museにゲームマスターを頼んだらClaudeに比べて全然面白くなかったのでスパルタ教育した話",
-      "publishedAt": "2026-12-23T06:39:05.000Z",
-      "articleUrl": "https://note.com/kesagiri_chop/n/n5234d18ea39f",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "rosanna_lips"
-      ]
-    },
-    {
-      "user": "hip_fish1515",
-      "name": "あんちゃん",
-      "profileUrl": "https://note.com/hip_fish1515",
-      "following": 298,
-      "followers": 153,
-      "gap": 145,
-      "articleTitle": "冬の動物たちが仲間入り。「動物図鑑塗り絵」山・高原・寒い地域編1〜3で全90種になりました",
-      "publishedAt": "2026-12-28T02:06:53.000Z",
-      "articleUrl": "https://note.com/hip_fish1515/n/ne75b34af9ee3",
+      "user": "aaaaaaiiiiiiiriu",
+      "name": "りう_aaaaaaiiiiiiiriu（Scratch）",
+      "profileUrl": "https://note.com/aaaaaaiiiiiiiriu",
+      "following": 309,
+      "followers": 178,
+      "gap": 131,
+      "articleTitle": "フォロワー100人！？まじで！？",
+      "publishedAt": "2026-12-24T05:44:45.000Z",
+      "articleUrl": "https://note.com/aaaaaaiiiiiiiriu/n/nc2c50205251a",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -299,12 +363,12 @@
       "user": "kyutc700",
       "name": "わんこママ｜マルプーまるちゃんの冬ケア",
       "profileUrl": "https://note.com/kyutc700",
-      "following": 288,
-      "followers": 170,
-      "gap": 118,
-      "articleTitle": "プロフィールの名前を直したら、14日変えられなくなった話",
-      "publishedAt": "2026-12-29T00:58:43.000Z",
-      "articleUrl": "https://note.com/kyutc700/n/n42c045aec2e9",
+      "following": 308,
+      "followers": 179,
+      "gap": 129,
+      "articleTitle": "初売上¥75。まるちゃんのあけおめ絵文字が売れた日",
+      "publishedAt": "2026-12-29T03:23:24.000Z",
+      "articleUrl": "https://note.com/kyutc700/n/nf7a266f420f1",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -312,31 +376,15 @@
       ]
     },
     {
-      "user": "adelina_style",
-      "name": "アデリナスタイル｜低刺激アクセサリー",
-      "profileUrl": "https://note.com/adelina_style",
-      "following": 161,
-      "followers": 50,
-      "gap": 111,
-      "articleTitle": "着物・振袖に似合うピアスの選び方｜初詣・成人式で浮かないサイズと色",
-      "publishedAt": "2026-12-23T01:54:48.000Z",
-      "articleUrl": "https://note.com/adelina_style/n/nad4d6311fc4c",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "hono9556"
-      ]
-    },
-    {
-      "user": "mirai_seiri_ai",
-      "name": "未来整理室 | 自己理解と暮らしの道具",
-      "profileUrl": "https://note.com/mirai_seiri_ai",
-      "following": 125,
-      "followers": 34,
-      "gap": 91,
-      "articleTitle": "送る前の誤字が不安な人へ。誤字脱字チェックを習慣にする小さな手順",
-      "publishedAt": "2026-12-28T09:14:36.000Z",
-      "articleUrl": "https://note.com/mirai_seiri_ai/n/ned71989992fc",
+      "user": "fit_daphne5077",
+      "name": "トシ | グルメ＆デザイン＆身だしなみ",
+      "profileUrl": "https://note.com/fit_daphne5077",
+      "following": 321,
+      "followers": 201,
+      "gap": 120,
+      "articleTitle": "化粧水だけだと冬は乾く人へ。髭剃り後の保湿を、朝と夜で分けてみた",
+      "publishedAt": "2026-12-29T01:02:25.000Z",
+      "articleUrl": "https://note.com/fit_daphne5077/n/n06234f427b32",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -344,31 +392,15 @@
       ]
     },
     {
-      "user": "akuragubuki",
-      "name": "桜の真ん中",
-      "profileUrl": "https://note.com/akuragubuki",
-      "following": 178,
-      "followers": 92,
-      "gap": 86,
-      "articleTitle": "スキ❤️100回　記念日 感謝。　創作小説　　『桜吹雪と月と…』#0版",
-      "publishedAt": "2026-12-28T01:13:13.000Z",
-      "articleUrl": "https://note.com/akuragubuki/n/n78193ce70171",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "potemushi"
-      ]
-    },
-    {
-      "user": "techno_cms",
-      "name": "テクノ日刊 AI・IT",
-      "profileUrl": "https://note.com/techno_cms",
-      "following": 215,
-      "followers": 155,
-      "gap": 60,
-      "articleTitle": "セゾン・UCカードで情報漏えいのおそれ　カード番号は？利用者が今日する3つ",
-      "publishedAt": "2026-12-28T21:30:00.000Z",
-      "articleUrl": "https://note.com/techno_cms/n/n04ad63ece37d",
+      "user": "kotatin",
+      "name": "こたちん",
+      "profileUrl": "https://note.com/kotatin",
+      "following": 444,
+      "followers": 329,
+      "gap": 115,
+      "articleTitle": "M-1の審査は名札でやればいい――絶対評価のふりをした相対評価",
+      "publishedAt": "2026-12-29T03:27:46.000Z",
+      "articleUrl": "https://note.com/kotatin/n/n222f093194f4",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -376,15 +408,15 @@
       ]
     },
     {
-      "user": "yushi_history",
-      "name": "游史Yushi",
-      "profileUrl": "https://note.com/yushi_history",
-      "following": 312,
-      "followers": 261,
-      "gap": 51,
-      "articleTitle": "神様を考える⑩｜〜大国主。やさしさと和の神＜前編③＞〜",
-      "publishedAt": "2026-12-28T23:23:52.000Z",
-      "articleUrl": "https://note.com/yushi_history/n/n523645d8e91c",
+      "user": "agile_gecko9819",
+      "name": "匠丸の呟き",
+      "profileUrl": "https://note.com/agile_gecko9819",
+      "following": 145,
+      "followers": 37,
+      "gap": 108,
+      "articleTitle": "一時停止を食らった。471回読まれても、リンクは1回しか見られなかった",
+      "publishedAt": "2026-12-24T01:58:42.000Z",
+      "articleUrl": "https://note.com/agile_gecko9819/n/nbbc56a9b743d",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
@@ -392,99 +424,67 @@
       ]
     },
     {
-      "user": "note_nyanta",
-      "name": "にゃんた@AIと副業をしてみる人",
-      "profileUrl": "https://note.com/note_nyanta",
-      "following": 137,
-      "followers": 88,
-      "gap": 49,
-      "articleTitle": "AIが調べたことを、そのままnoteに書かない — 「出典・確認日・未確認」を分けて残す実践記録",
-      "publishedAt": "2026-12-28T11:19:19.000Z",
-      "articleUrl": "https://note.com/note_nyanta/n/nee746432dc1b",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "potemushi"
-      ]
-    },
-    {
-      "user": "glad_turkey7612",
-      "name": "黎明@変わらない気持ちで素直な心で♪",
-      "profileUrl": "https://note.com/glad_turkey7612",
-      "following": 242,
-      "followers": 197,
-      "gap": 45,
-      "articleTitle": "☆限られた時間の中でどれだけアイデアを詰め込み、形にする難しさ☆",
-      "publishedAt": "2026-12-17T03:41:21.000Z",
-      "articleUrl": "https://note.com/glad_turkey7612/n/n4602df4da8f6",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "potemushi"
-      ]
-    },
-    {
-      "user": "kokorokirei",
-      "name": "月星 キレイ｜宇宙と精霊のスピリチュアルカウンセラー",
-      "profileUrl": "https://note.com/kokorokirei",
-      "following": 166,
-      "followers": 133,
-      "gap": 33,
-      "articleTitle": "えらい、私！",
-      "publishedAt": "2026-12-28T14:57:37.000Z",
-      "articleUrl": "https://note.com/kokorokirei/n/nc0be0936c25b",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "rosanna_lips"
-      ]
-    },
-    {
-      "user": "sinoakix",
-      "name": "志野秋",
-      "profileUrl": "https://note.com/sinoakix",
-      "following": 40,
+      "user": "handitian",
+      "name": "Atelier Handitian",
+      "profileUrl": "https://note.com/handitian",
+      "following": 115,
       "followers": 16,
-      "gap": 24,
-      "articleTitle": "会社員の告知が1回出なかった。時刻の直し方",
-      "publishedAt": "2026-12-28T03:00:00.000Z",
-      "articleUrl": "https://note.com/sinoakix/n/ne66f477524e9",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "potemushi"
-      ]
-    },
-    {
-      "user": "crisp_bee2544",
-      "name": "清羽",
-      "profileUrl": "https://note.com/crisp_bee2544",
-      "following": 45,
-      "followers": 22,
-      "gap": 23,
-      "articleTitle": "【完成】『将星の地平Ⅱ 〜戦国大絵巻〜』できました！ 城も武将も3倍超えの戦国国盗り、正式公開です",
-      "publishedAt": "2026-12-28T11:56:29.000Z",
-      "articleUrl": "https://note.com/crisp_bee2544/n/n30f801fb0c4d",
-      "liked": false,
-      "status": "review_only",
-      "prioritySources": [
-        "potemushi"
-      ]
-    },
-    {
-      "user": "large_robin6258",
-      "name": "SORAHA",
-      "profileUrl": "https://note.com/large_robin6258",
-      "following": 41,
-      "followers": 22,
-      "gap": 19,
-      "articleTitle": "「そこそこの幸せ」だったのは、〇〇しなさすぎたから",
-      "publishedAt": "2026-12-28T14:01:26.000Z",
-      "articleUrl": "https://note.com/large_robin6258/n/n088703b765ab",
+      "gap": 99,
+      "articleTitle": "副業の所得が20万円を超えたら、確定申告では何をすればいい？年明けにやる準備の手順",
+      "publishedAt": "2026-12-27T11:03:47.000Z",
+      "articleUrl": "https://note.com/handitian/n/n4e79dc2f6983",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
         "rosanna_lips"
+      ]
+    },
+    {
+      "user": "usa_kinako",
+      "name": "うさきなこ",
+      "profileUrl": "https://note.com/usa_kinako",
+      "following": 271,
+      "followers": 172,
+      "gap": 99,
+      "articleTitle": "副業探し2",
+      "publishedAt": "2026-12-24T08:46:10.000Z",
+      "articleUrl": "https://note.com/usa_kinako/n/nf4c31ef23527",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
+      ]
+    },
+    {
+      "user": "vivid_eel5540",
+      "name": "のの",
+      "profileUrl": "https://note.com/vivid_eel5540",
+      "following": 202,
+      "followers": 162,
+      "gap": 40,
+      "articleTitle": "20年リバウンドなしの食習慣｜第8話 「ほんとに花粉のせい？」薬が大好きだった私が、食を変えて花粉症を手放した話",
+      "publishedAt": "2026-12-28T05:49:41.000Z",
+      "articleUrl": "https://note.com/vivid_eel5540/n/nde74698f1848",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "rosanna_lips"
+      ]
+    },
+    {
+      "user": "yotsuyas_note",
+      "name": "四谷",
+      "profileUrl": "https://note.com/yotsuyas_note",
+      "following": 71,
+      "followers": 33,
+      "gap": 38,
+      "articleTitle": "AIポン出しのBGMがダサかったので、AIで動く作曲エンジンを自作しました。『komorebi』の紹介",
+      "publishedAt": "2026-12-29T03:17:59.000Z",
+      "articleUrl": "https://note.com/yotsuyas_note/n/n58b98b012c79",
+      "liked": false,
+      "status": "review_only",
+      "prioritySources": [
+        "potemushi"
       ]
     },
     {
@@ -492,11 +492,11 @@
       "name": "チクサム",
       "profileUrl": "https://note.com/like_pipit9412",
       "following": 36,
-      "followers": 18,
-      "gap": 18,
-      "articleTitle": "ゲームの仲間を増やしたい！ 新しい３人を考えてみた話",
-      "publishedAt": "2026-12-26T11:02:52.000Z",
-      "articleUrl": "https://note.com/like_pipit9412/n/n482eeb4c83e8",
+      "followers": 19,
+      "gap": 17,
+      "articleTitle": "ゲームのキャラを6人並べたら、太もものベルトが気になった話",
+      "publishedAt": "2026-12-29T10:59:16.000Z",
+      "articleUrl": "https://note.com/like_pipit9412/n/n629a061fcf34",
       "liked": false,
       "status": "review_only",
       "prioritySources": [
